@@ -33,3 +33,7 @@ Open reference index of 2026 U.S. state and municipal residential security depos
 | [colorado](https://depositreturnguide.com/colorado/) |  | No statewide interest requirement, though the City of Boulder enforces a local annual deposit interest ordinance. |  | C.R.S. § 38-12-103 |
 | [oregon](https://depositreturnguide.com/oregon/) |  | No statewide interest requirement, though Portland landlords must hold deposits in a separate bank account and pay any interest earned. |  | ORS § 90.300 |
 | [nevada](https://depositreturnguide.com/nevada/) |  | No mandatory statewide interest on residential security deposits in Nevada. |  | NRS § 118A.242 |
+
+## Machine-Readable CSV Dataset (CC BY 4.0)
+
+- [`us-security-deposit-laws-2026.csv`](./us-security-deposit-laws-2026.csv) — Official 2026 U.S. 27-jurisdiction security deposit return deadlines, interest rules, penalty multipliers, and small-claims limits compiled by [DepositReturnGuide.com](https://depositreturnguide.com/).
