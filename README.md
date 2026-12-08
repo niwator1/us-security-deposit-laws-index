@@ -1,13 +1,20 @@
-# U.S. Security Deposit Interest & Return Deadline Index (2026)
+# U.S. Security Deposit Interest, Return Deadlines & Rent Late Fee Index (2026 — 41 Jurisdictions)
 
-Open reference index of 2026 U.S. state and municipal residential security deposit return deadlines, mandatory annual interest rates, and statutory bad-faith penalties (**33 jurisdictions**, updated December 2026).
+An open reference dataset covering **41 U.S. states and major cities** for residential security deposit return deadlines, mandatory interest rules, bad-faith statutory penalties, and statutory rent late fee caps. Maintained by **[DepositReturnGuide.com](https://depositreturnguide.com/)**.
 
-- **Interactive Multi-Year Calculator**: https://depositreturnguide.com/
-- **Full 33-Jurisdiction Comparison Table**: https://depositreturnguide.com/states/
-- **Statute-Cited Demand Letter Generator**: https://depositreturnguide.com/demand-letter/
-- **Landlord Cleaning Fee Deduction Rules**: https://depositreturnguide.com/can-landlord-deduct-cleaning-fee-from-security-deposit/
+## Interactive Calculators & Tools
+- **[All 41 State & City Deposit Calculators](https://depositreturnguide.com/states/)** — Free instant deposit return deadline, statutory interest, and printable PDF statutory summary card.
+- **[U.S. Rent Late Fee Cap Calculator (2026)](https://depositreturnguide.com/rent-late-fee-calculator/)** — Check whether a landlord's late rent fee violates state statutory caps:
+  - [Maryland Late Fee Calculator (5% Cap)](https://depositreturnguide.com/maryland-late-fee-calculator/)
+  - [New York Late Fee Calculator ($50 or 5% Cap)](https://depositreturnguide.com/new-york-late-fee-calculator/)
+  - [Minnesota Late Fee Calculator (8% Cap)](https://depositreturnguide.com/minnesota-late-fee-calculator/)
+  - [Pennsylvania Late Fee Calculator](https://depositreturnguide.com/pennsylvania-late-fee-calculator/)
+  - [Arizona Late Fee Calculator](https://depositreturnguide.com/arizona-late-fee-calculator/)
+- **[Demand Letter & Small Claims Evidence Kits](https://depositreturnguide.com/pricing/)** — One-time statutory demand letter & small-claims evidence packs (no subscription).
 
-| Jurisdiction | Return Deadline | 2026 Mandatory Interest | Bad-Faith Penalty | Primary Statute |
+## Complete 41-Jurisdiction Statutory Table (2026)
+
+| Jurisdiction | Return Deadline | Statutory Interest Rule | Bad-Faith Penalty | Primary Statute |
 |---|---|---|---|---|
 | [San Francisco, CA](https://depositreturnguide.com/california/san-francisco/) | 21 days | Mandatory annual simple interest for deposits held ≥1 year. Rate resets every March 1 by the San Francisco Rent Board. Landlords may offset 50% of the annual Rent Board fee if applicable. | Up to 2x deposit | S.F. Admin. Code Ch. 49 & Cal. Civ. Code § 1950.5 |
 | [Los Angeles, CA (RSO)](https://depositreturnguide.com/california/los-angeles/) | 21 days | Mandatory annual interest for Rent Stabilization Ordinance (RSO) units (generally buildings built on or before Oct 1, 1978) held ≥1 year. Landlords may pay the LAHD set rate or actual bank interest earned. | Up to 2x deposit | LAMC § 151.06.02 & Cal. Civ. Code § 1950.5 |
@@ -20,8 +27,8 @@ Open reference index of 2026 U.S. state and municipal residential security depos
 | [Massachusetts](https://depositreturnguide.com/massachusetts/) | 30 days | Landlords must pay 5% per year — OR the actual lower interest rate paid by the Massachusetts bank if the deposit was properly held in a separate MA escrow account (tenants held ≥1 year). | Up to 3x deposit | M.G.L. c. 186, § 15B |
 | [New Jersey](https://depositreturnguide.com/new-jersey/) | 30 days | Deposits must be held in a NJ interest-bearing account (money market or savings). 100% of interest earned belongs to the tenant and must be paid or credited annually. If landlord fails to escrow/notify within 30 days, tenant can apply deposit + 7% interest toward rent. | Up to 2x deposit | N.J.S.A. 46:8-19 to 46:8-21.1 |
 | [Washington, D.C.](https://depositreturnguide.com/washington-dc/) | 45 days | Deposits must be held in an interest-bearing escrow account inside a D.C. financial institution. For tenancies ≥12 months, tenant receives the actual statement savings rate paid by that bank. | Up to 3x deposit | 14 DCMR § 308–311 & D.C. Code § 42-3502.17 |
-| [Minnesota](https://depositreturnguide.com/minnesota/) | 21 days | Fixed statutory 1% simple non-compounded interest per year on all residential security deposits, computed from the first day of the next month following full deposit payment. | Up to 2x + $500 | Minn. Stat. § 504B.178 |
-| [Texas](https://depositreturnguide.com/texas/) | 30 days | Texas does not require landlords to pay interest on residential security deposits. | Up to 3x + $100 | Tex. Prop. Code §§ 92.103–92.109 |
+| [Minnesota](https://depositreturnguide.com/minnesota/) | 21 days | Fixed statutory 1% simple non-compounded interest per year on all residential security deposits, computed from the first day of the next month following full deposit payment. | Up to 2x deposit + $500 | Minn. Stat. § 504B.178 |
+| [Texas](https://depositreturnguide.com/texas/) | 30 days | Texas does not require landlords to pay interest on residential security deposits. | Up to 3x deposit + $100 | Tex. Prop. Code §§ 92.103–92.109 |
 | [Florida](https://depositreturnguide.com/florida/) | 15 days | Landlords may hold deposits in a non-interest account OR an interest-bearing FL account (if interest-bearing, landlord must pay 75% of annualized average rate or 5% simple interest). | Up to 1x deposit | Fla. Stat. § 83.49 |
 | [Washington (incl. Seattle)](https://depositreturnguide.com/washington/) | 30 days | Washington state law does not require landlords to pay interest on security deposits (interest belongs to the landlord unless lease states otherwise). | Up to 2x deposit | RCW 59.18.280 |
 | [Pennsylvania](https://depositreturnguide.com/pennsylvania/) | 30 days | For tenancies lasting longer than 2 years with deposits over $100, landlords must place the deposit in an interest-bearing escrow account and pay accrued interest annually starting at the end of year 3 (landlord may retain 1% as an administrative fee). | Up to 2x deposit | 68 P.S. §§ 250.511a–250.512 |
@@ -41,17 +48,19 @@ Open reference index of 2026 U.S. state and municipal residential security depos
 | [Wisconsin](https://depositreturnguide.com/wisconsin/) | 21 days | Wisconsin does not mandate statewide deposit interest, but enforces one of the strictest 21-day return and double-damages statutes in the Midwest. | Up to 2.0x deposit | Wis. Admin. Code § ATCP 134.06 & Wis. Stat. § 704.28 |
 | [Missouri](https://depositreturnguide.com/missouri/) | 30 days | Missouri does not require landlords to pay interest on security deposits, but caps deposits at 2 months' rent and penalizes wrongful withholding at 2x. | Up to 2.0x deposit | Mo. Rev. Stat. § 535.300 |
 | [South Carolina](https://depositreturnguide.com/south-carolina/) | 30 days | South Carolina does not require deposit interest, but imposes harsh treble (3x) damages plus attorney's fees for wrongful withholding. | Up to 3.0x deposit | S.C. Code Ann. § 27-40-410 |
-| [Utah](https://depositreturnguide.com/utah/) | 30 days | Utah does not require interest on security deposits, but provides a fast 5-business-day formal demand notice remedy that triggers civil penalties and attorney's fees. | Up to 1.0x + $100 | Utah Code Ann. § 57-17-3 & § 57-17-5 |
+| [Utah](https://depositreturnguide.com/utah/) | 30 days | Utah does not require interest on security deposits, but provides a fast 5-business-day formal demand notice remedy that triggers civil penalties and attorney's fees. | Up to 1.0x deposit + $100 | Utah Code Ann. § 57-17-3 & § 57-17-5 |
+| [Alabama](https://depositreturnguide.com/alabama/) | 60 days | Alabama does not require landlords to pay interest on residential security deposits, but enforces a strict 1-month cap and 2x damages for late return. | Up to 2.0x deposit | Ala. Code § 35-9A-201 |
+| [Kentucky](https://depositreturnguide.com/kentucky/) | 30 days | Kentucky does not require deposit interest, but mandates a separate bank account and move-in/move-out damage checklists—failure forfeits all right to withhold. | Up to 1.0x deposit | Ky. Rev. Stat. § 383.580 |
+| [Louisiana](https://depositreturnguide.com/louisiana/) | 30 days | Louisiana does not require interest on security deposits, but penalizes willful non-return with double damages (or $300 minimum) plus attorney's fees. | Up to 2.0x deposit | La. R.S. 9:3251 – 9:3253 |
+| [Oklahoma](https://depositreturnguide.com/oklahoma/) | 45 days | Oklahoma does not require deposit interest, but requires landlords to hold deposits in an Oklahoma escrow account and return them within 45 days of written demand. | Up to 1.0x deposit | 41 O.S. § 115 |
+| [Iowa](https://depositreturnguide.com/iowa/) | 30 days | Iowa caps deposits at 2 months' rent and requires separate trust/bank accounts; bad-faith retention triggers forfeiture plus up to $200 punitive damages and attorney's fees. | Up to 1.0x deposit + $200 | Iowa Code § 562A.12 |
+| [Arkansas](https://depositreturnguide.com/arkansas/) | 60 days | Arkansas does not require deposit interest, but caps deposits at 2 months' rent for covered landlords and awards 2x damages plus attorney's fees for wrongful withholding. | Up to 2.0x deposit | Ark. Code Ann. § 18-16-304 – 306 |
+| [Kansas](https://depositreturnguide.com/kansas/) | 30 days | Kansas does not require deposit interest, but enforces strict 1-month/1.5-month caps and awards 1.5x damages for wrongful withholding. | Up to 1.5x deposit | K.S.A. § 58-2550 |
+| [Mississippi](https://depositreturnguide.com/mississippi/) | 45 days | Mississippi does not require interest on security deposits, but enforces a 45-day return window and up to $200 in statutory bad-faith damages. | Up to 1.0x deposit + $200 | Miss. Code Ann. § 89-8-21 |
 
 ## Machine-Readable CSV Dataset (CC BY 4.0)
 
-- [`us-security-deposit-laws-2026.csv`](./us-security-deposit-laws-2026.csv) — Official 2026 U.S. 33-jurisdiction security deposit return deadlines, interest rules, penalty multipliers, and small-claims limits compiled by [DepositReturnGuide.com](https://depositreturnguide.com/).
+- [`us-security-deposit-laws-2026.csv`](./us-security-deposit-laws-2026.csv) — Structured 41-jurisdiction dataset with statutory citations, return deadlines, deposit caps, penalty multipliers, small claims limits, and official government source URLs.
 
-## Newly Added States (December 2026 Expansion)
-
-- [Tennessee Security Deposit Law & Calculator](https://depositreturnguide.com/tennessee/)
-- [Indiana Security Deposit Law & Calculator](https://depositreturnguide.com/indiana/)
-- [Wisconsin Security Deposit Law & Calculator](https://depositreturnguide.com/wisconsin/)
-- [Missouri Security Deposit Law & Calculator](https://depositreturnguide.com/missouri/)
-- [South Carolina Security Deposit Law & Calculator](https://depositreturnguide.com/south-carolina/)
-- [Utah Security Deposit Law & Calculator](https://depositreturnguide.com/utah/)
+## Disclaimer
+Informational legal reference compiled from official state and municipal statutes. Not legal advice.
