@@ -1,66 +1,77 @@
-# U.S. Security Deposit Interest, Return Deadlines & Rent Late Fee Index (2026 — 41 Jurisdictions)
+# 2026 U.S. Security Deposit Laws & Rent Late Fee Caps Index (All 50 States + D.C. + 5 Cities)
 
-An open reference dataset covering **41 U.S. states and major cities** for residential security deposit return deadlines, mandatory interest rules, bad-faith statutory penalties, and statutory rent late fee caps. Maintained by **[DepositReturnGuide.com](https://depositreturnguide.com/)**.
+An open CC BY 4.0 statutory reference index covering **all 56 U.S. jurisdictions** (all 50 states, Washington D.C., and 5 high-interest municipal ordinances) plus **25 state rent late fee cap calculators**, curated by **[DepositReturnGuide.com](https://depositreturnguide.com/)**.
 
-## Interactive Calculators & Tools
-- **[All 41 State & City Deposit Calculators](https://depositreturnguide.com/states/)** — Free instant deposit return deadline, statutory interest, and printable PDF statutory summary card.
-- **[U.S. Rent Late Fee Cap Calculator (2026)](https://depositreturnguide.com/rent-late-fee-calculator/)** — Check whether a landlord's late rent fee violates state statutory caps:
-  - [Maryland Late Fee Calculator (5% Cap)](https://depositreturnguide.com/maryland-late-fee-calculator/)
-  - [New York Late Fee Calculator ($50 or 5% Cap)](https://depositreturnguide.com/new-york-late-fee-calculator/)
-  - [Minnesota Late Fee Calculator (8% Cap)](https://depositreturnguide.com/minnesota-late-fee-calculator/)
-  - [Pennsylvania Late Fee Calculator](https://depositreturnguide.com/pennsylvania-late-fee-calculator/)
-  - [Arizona Late Fee Calculator](https://depositreturnguide.com/arizona-late-fee-calculator/)
-- **[Demand Letter & Small Claims Evidence Kits](https://depositreturnguide.com/pricing/)** — One-time statutory demand letter & small-claims evidence packs (no subscription).
+## Free Interactive Tools & Datasets
+- **[All-50-State Security Deposit Return & Interest Calculator](https://depositreturnguide.com/)** — Instant statutory deadline, interest calculation, and printable PDF legal summary card.
+- **[56-Jurisdiction Benchmark Table](https://depositreturnguide.com/states/)** — Side-by-side comparison of return deadlines, statutory interest rates, bad-faith penalty multipliers, and small claims limits.
+- **[25-State Rent Late Fee Cap Calculator Hub](https://depositreturnguide.com/rent-late-fee-calculator/)** — Check statutory grace periods, maximum percentage/dollar caps, and overcharge flags.
+- **[Tenant Demand Letter & Small Claims Evidence Packages](https://depositreturnguide.com/pricing/)** — One-time statutory demand letter & court evidence templates.
+- **[Open CSV Dataset](./us-security-deposit-laws-2026.csv)** — Machine-readable 56-jurisdiction table (`CC BY 4.0`). See also [Changelog](https://depositreturnguide.com/changelog/).
 
-## Complete 41-Jurisdiction Statutory Table (2026)
+## 25-State Rent Late Fee Calculators (2026)
+[Arizona](https://depositreturnguide.com/arizona-late-fee-calculator/) | [California](https://depositreturnguide.com/california-late-fee-calculator/) | [Colorado](https://depositreturnguide.com/colorado-late-fee-calculator/) | [Florida](https://depositreturnguide.com/florida-late-fee-calculator/) | [Georgia](https://depositreturnguide.com/georgia-late-fee-calculator/) | [Illinois (incl. Chicago)](https://depositreturnguide.com/illinois-late-fee-calculator/) | [Indiana](https://depositreturnguide.com/indiana-late-fee-calculator/) | [Maryland](https://depositreturnguide.com/maryland-late-fee-calculator/) | [Massachusetts](https://depositreturnguide.com/massachusetts-late-fee-calculator/) | [Michigan](https://depositreturnguide.com/michigan-late-fee-calculator/) | [Minnesota](https://depositreturnguide.com/minnesota-late-fee-calculator/) | [Missouri](https://depositreturnguide.com/missouri-late-fee-calculator/) | [Nevada](https://depositreturnguide.com/nevada-late-fee-calculator/) | [New Jersey](https://depositreturnguide.com/new-jersey-late-fee-calculator/) | [New York](https://depositreturnguide.com/new-york-late-fee-calculator/) | [North Carolina](https://depositreturnguide.com/north-carolina-late-fee-calculator/) | [Ohio](https://depositreturnguide.com/ohio-late-fee-calculator/) | [Oregon](https://depositreturnguide.com/oregon-late-fee-calculator/) | [Pennsylvania](https://depositreturnguide.com/pennsylvania-late-fee-calculator/) | [South Carolina](https://depositreturnguide.com/south-carolina-late-fee-calculator/) | [Tennessee](https://depositreturnguide.com/tennessee-late-fee-calculator/) | [Texas](https://depositreturnguide.com/texas-late-fee-calculator/) | [Virginia](https://depositreturnguide.com/virginia-late-fee-calculator/) | [Washington](https://depositreturnguide.com/washington-late-fee-calculator/) | [Wisconsin](https://depositreturnguide.com/wisconsin-late-fee-calculator/)
 
-| Jurisdiction | Return Deadline | Statutory Interest Rule | Bad-Faith Penalty | Primary Statute |
-|---|---|---|---|---|
-| [San Francisco, CA](https://depositreturnguide.com/california/san-francisco/) | 21 days | Mandatory annual simple interest for deposits held ≥1 year. Rate resets every March 1 by the San Francisco Rent Board. Landlords may offset 50% of the annual Rent Board fee if applicable. | Up to 2x deposit | S.F. Admin. Code Ch. 49 & Cal. Civ. Code § 1950.5 |
-| [Los Angeles, CA (RSO)](https://depositreturnguide.com/california/los-angeles/) | 21 days | Mandatory annual interest for Rent Stabilization Ordinance (RSO) units (generally buildings built on or before Oct 1, 1978) held ≥1 year. Landlords may pay the LAHD set rate or actual bank interest earned. | Up to 2x deposit | LAMC § 151.06.02 & Cal. Civ. Code § 1950.5 |
-| [California (Statewide)](https://depositreturnguide.com/california/) | 21 days | No statewide interest mandate, but 15+ California cities (including San Francisco, Los Angeles RSO, Berkeley, Santa Monica, West Hollywood, Hayward) enforce local interest ordinances. | Up to 2x deposit | Cal. Civ. Code § 1950.5 (incl. AB 12) |
-| [New York / NYC](https://depositreturnguide.com/new-york/nyc/) | 14 days | Buildings with 6+ residential units must hold deposits in a NY interest-bearing bank account at the prevailing local rate. Landlords may keep up to 1% per year as an administrative fee; the balance belongs to the tenant. | Up to 2x deposit | N.Y. Gen. Oblig. Law § 7-103 & § 7-108 |
-| [Maryland](https://depositreturnguide.com/maryland/) | 45 days | Mandatory simple interest on deposits of $50+ held ≥6 months. Annual rate equals the greater of 1.5% or the 1-year U.S. Treasury yield on the first business day of the year. | Up to 3x deposit | Md. Code, Real Prop. § 8-203 |
-| [Connecticut](https://depositreturnguide.com/connecticut/) | 21 days | Statewide mandatory annual interest set by the Connecticut Banking Commissioner. Paid annually on the tenancy anniversary or credited to rent. | Up to 2x deposit | Conn. Gen. Stat. § 47a-21 |
-| [Chicago, IL (RLTO)](https://depositreturnguide.com/illinois/chicago/) | 45 days | Mandatory annual interest for RLTO-covered units held >6 months (exempts owner-occupied buildings with ≤6 units). Must be paid within 30 days after each 12-month rental period. | Up to 2x deposit | Chicago Mun. Code § 5-12-080 (RLTO) |
-| [Illinois (Statewide)](https://depositreturnguide.com/illinois/) | 45 days | Statewide interest applies only to residential complexes with 25+ units held >6 months (at the largest Illinois commercial bank's passbook savings rate, ~0.01%). | Up to 2x deposit | 765 ILCS 710 & 765 ILCS 715 |
-| [Massachusetts](https://depositreturnguide.com/massachusetts/) | 30 days | Landlords must pay 5% per year — OR the actual lower interest rate paid by the Massachusetts bank if the deposit was properly held in a separate MA escrow account (tenants held ≥1 year). | Up to 3x deposit | M.G.L. c. 186, § 15B |
-| [New Jersey](https://depositreturnguide.com/new-jersey/) | 30 days | Deposits must be held in a NJ interest-bearing account (money market or savings). 100% of interest earned belongs to the tenant and must be paid or credited annually. If landlord fails to escrow/notify within 30 days, tenant can apply deposit + 7% interest toward rent. | Up to 2x deposit | N.J.S.A. 46:8-19 to 46:8-21.1 |
-| [Washington, D.C.](https://depositreturnguide.com/washington-dc/) | 45 days | Deposits must be held in an interest-bearing escrow account inside a D.C. financial institution. For tenancies ≥12 months, tenant receives the actual statement savings rate paid by that bank. | Up to 3x deposit | 14 DCMR § 308–311 & D.C. Code § 42-3502.17 |
-| [Minnesota](https://depositreturnguide.com/minnesota/) | 21 days | Fixed statutory 1% simple non-compounded interest per year on all residential security deposits, computed from the first day of the next month following full deposit payment. | Up to 2x deposit + $500 | Minn. Stat. § 504B.178 |
-| [Texas](https://depositreturnguide.com/texas/) | 30 days | Texas does not require landlords to pay interest on residential security deposits. | Up to 3x deposit + $100 | Tex. Prop. Code §§ 92.103–92.109 |
-| [Florida](https://depositreturnguide.com/florida/) | 15 days | Landlords may hold deposits in a non-interest account OR an interest-bearing FL account (if interest-bearing, landlord must pay 75% of annualized average rate or 5% simple interest). | Up to 1x deposit | Fla. Stat. § 83.49 |
-| [Washington (incl. Seattle)](https://depositreturnguide.com/washington/) | 30 days | Washington state law does not require landlords to pay interest on security deposits (interest belongs to the landlord unless lease states otherwise). | Up to 2x deposit | RCW 59.18.280 |
-| [Pennsylvania](https://depositreturnguide.com/pennsylvania/) | 30 days | For tenancies lasting longer than 2 years with deposits over $100, landlords must place the deposit in an interest-bearing escrow account and pay accrued interest annually starting at the end of year 3 (landlord may retain 1% as an administrative fee). | Up to 2x deposit | 68 P.S. §§ 250.511a–250.512 |
-| [Ohio](https://depositreturnguide.com/ohio/) | 30 days | Mandatory 5% annual interest on any deposit amount exceeding 1 month's rent (when deposit > $50) if the tenant remains in possession for 6 months or more, payable annually. | Up to 1x deposit | Ohio Rev. Code § 5321.16 |
-| [Georgia](https://depositreturnguide.com/georgia/) | 30 days | No mandatory interest statewide, though landlords owning >10 units (or using a management agent) must hold deposits in a separate escrow account or post a surety bond. | Up to 3x deposit | O.C.G.A. §§ 44-7-30 to 44-7-37 |
-| [North Carolina](https://depositreturnguide.com/north-carolina/) | 30 days | No mandatory statutory interest, but deposits must be placed in a licensed North Carolina trust account or backed by a surety bond, and the bank name/address must be disclosed within 30 days. | Up to 1x deposit | N.C.G.S. §§ 42-50 to 42-56 |
-| [Virginia](https://depositreturnguide.com/virginia/) | 45 days | Virginia repealed its statewide security deposit interest requirement in 2015; no interest is mandated unless specified in your lease. | Up to 1x deposit | Va. Code § 55.1-1226 |
-| [Michigan](https://depositreturnguide.com/michigan/) | 30 days | No mandatory statewide interest, though deposits must be held in a regulated financial institution or backed by a surety bond. | Up to 2x deposit | MCL §§ 554.601–554.616 |
-| [Arizona](https://depositreturnguide.com/arizona/) | 14 days | No mandatory statewide interest on residential security deposits in Arizona. | Up to 2x deposit | A.R.S. § 33-1321 |
-| [Colorado](https://depositreturnguide.com/colorado/) | 30 days | No statewide interest requirement, though the City of Boulder enforces a local annual deposit interest ordinance. | Up to 3x deposit | C.R.S. § 38-12-103 |
-| [Oregon](https://depositreturnguide.com/oregon/) | 31 days | No statewide interest requirement, though Portland landlords must hold deposits in a separate bank account and pay any interest earned. | Up to 2x deposit | ORS § 90.300 |
-| [Nevada](https://depositreturnguide.com/nevada/) | 30 days | No mandatory statewide interest on residential security deposits in Nevada. | Up to 1x deposit | NRS § 118A.242 |
-| [New York State](https://depositreturnguide.com/new-york/) | 14 days | Buildings with 6 or more residential units must hold deposits in an interest-bearing NY bank account and pay prevailing interest minus up to 1% administrative fee. | Up to 2.0x deposit | N.Y. Gen. Oblig. Law §§ 7-103 & 7-108 |
-| [Seattle, WA](https://depositreturnguide.com/washington/seattle/) | 30 days | No mandatory interest, but Seattle enforces strict written move-in checklist and itemized receipt requirements; deposits must be held in a trust account. | Up to 2.0x deposit | SMC 7.24.030 & RCW 59.18.280 |
-| [Tennessee](https://depositreturnguide.com/tennessee/) | 30 days | Tennessee does not require landlords to pay interest on residential security deposits, but requires a separate dedicated bank account in counties covered by URLTA. | Up to 1.0x deposit | Tenn. Code Ann. § 66-28-301 |
-| [Indiana](https://depositreturnguide.com/indiana/) | 45 days | Indiana does not require interest on residential security deposits, but enforces a strict 45-day forfeiture rule. | Up to 1.0x deposit | Ind. Code § 32-31-3-12 to § 32-31-3-16 |
-| [Wisconsin](https://depositreturnguide.com/wisconsin/) | 21 days | Wisconsin does not mandate statewide deposit interest, but enforces one of the strictest 21-day return and double-damages statutes in the Midwest. | Up to 2.0x deposit | Wis. Admin. Code § ATCP 134.06 & Wis. Stat. § 704.28 |
-| [Missouri](https://depositreturnguide.com/missouri/) | 30 days | Missouri does not require landlords to pay interest on security deposits, but caps deposits at 2 months' rent and penalizes wrongful withholding at 2x. | Up to 2.0x deposit | Mo. Rev. Stat. § 535.300 |
-| [South Carolina](https://depositreturnguide.com/south-carolina/) | 30 days | South Carolina does not require deposit interest, but imposes harsh treble (3x) damages plus attorney's fees for wrongful withholding. | Up to 3.0x deposit | S.C. Code Ann. § 27-40-410 |
-| [Utah](https://depositreturnguide.com/utah/) | 30 days | Utah does not require interest on security deposits, but provides a fast 5-business-day formal demand notice remedy that triggers civil penalties and attorney's fees. | Up to 1.0x deposit + $100 | Utah Code Ann. § 57-17-3 & § 57-17-5 |
-| [Alabama](https://depositreturnguide.com/alabama/) | 60 days | Alabama does not require landlords to pay interest on residential security deposits, but enforces a strict 1-month cap and 2x damages for late return. | Up to 2.0x deposit | Ala. Code § 35-9A-201 |
-| [Kentucky](https://depositreturnguide.com/kentucky/) | 30 days | Kentucky does not require deposit interest, but mandates a separate bank account and move-in/move-out damage checklists—failure forfeits all right to withhold. | Up to 1.0x deposit | Ky. Rev. Stat. § 383.580 |
-| [Louisiana](https://depositreturnguide.com/louisiana/) | 30 days | Louisiana does not require interest on security deposits, but penalizes willful non-return with double damages (or $300 minimum) plus attorney's fees. | Up to 2.0x deposit | La. R.S. 9:3251 – 9:3253 |
-| [Oklahoma](https://depositreturnguide.com/oklahoma/) | 45 days | Oklahoma does not require deposit interest, but requires landlords to hold deposits in an Oklahoma escrow account and return them within 45 days of written demand. | Up to 1.0x deposit | 41 O.S. § 115 |
-| [Iowa](https://depositreturnguide.com/iowa/) | 30 days | Iowa caps deposits at 2 months' rent and requires separate trust/bank accounts; bad-faith retention triggers forfeiture plus up to $200 punitive damages and attorney's fees. | Up to 1.0x deposit + $200 | Iowa Code § 562A.12 |
-| [Arkansas](https://depositreturnguide.com/arkansas/) | 60 days | Arkansas does not require deposit interest, but caps deposits at 2 months' rent for covered landlords and awards 2x damages plus attorney's fees for wrongful withholding. | Up to 2.0x deposit | Ark. Code Ann. § 18-16-304 – 306 |
-| [Kansas](https://depositreturnguide.com/kansas/) | 30 days | Kansas does not require deposit interest, but enforces strict 1-month/1.5-month caps and awards 1.5x damages for wrongful withholding. | Up to 1.5x deposit | K.S.A. § 58-2550 |
-| [Mississippi](https://depositreturnguide.com/mississippi/) | 45 days | Mississippi does not require interest on security deposits, but enforces a 45-day return window and up to $200 in statutory bad-faith damages. | Up to 1.0x deposit + $200 | Miss. Code Ann. § 89-8-21 |
+## All 56 U.S. Jurisdictions (Security Deposit Return Deadlines & Statutory Interest)
 
-## Machine-Readable CSV Dataset (CC BY 4.0)
-
-- [`us-security-deposit-laws-2026.csv`](./us-security-deposit-laws-2026.csv) — Structured 41-jurisdiction dataset with statutory citations, return deadlines, deposit caps, penalty multipliers, small claims limits, and official government source URLs.
+| Jurisdiction | Return Deadline | Interest Required | Latest Rate | Bad-Faith Penalty | Statute | Official Guide |
+|---|---:|---|---:|---|---|---|
+| San Francisco, CA | 21 days | yes | 4.20% | 2x | S.F. Admin. Code Ch. 49 & Cal. Civ. Code § 1950.5 | [San Francisco, CA Calculator](https://depositreturnguide.com/california/san-francisco/) |
+| Los Angeles, CA (RSO) | 21 days | yes | 3.03% | 2x | LAMC § 151.06.02 & Cal. Civ. Code § 1950.5 | [Los Angeles, CA (RSO) Calculator](https://depositreturnguide.com/california/los-angeles/) |
+| California (Statewide) | 21 days | no | 0% | 2x | Cal. Civ. Code § 1950.5 (incl. AB 12) | [California (Statewide) Calculator](https://depositreturnguide.com/california/) |
+| New York / NYC | 14 days | yes | bank% | 2x | N.Y. Gen. Oblig. Law § 7-103 & § 7-108 | [New York / NYC Calculator](https://depositreturnguide.com/new-york/nyc/) |
+| Maryland | 45 days | yes | 3.47% | 3x | Md. Code, Real Prop. § 8-203 | [Maryland Calculator](https://depositreturnguide.com/maryland/) |
+| Connecticut | 21 days | yes | 0.49% | 2x | Conn. Gen. Stat. § 47a-21 | [Connecticut Calculator](https://depositreturnguide.com/connecticut/) |
+| Chicago, IL (RLTO) | 45 days | yes | 0.01% | 2x | Chicago Mun. Code § 5-12-080 (RLTO) | [Chicago, IL (RLTO) Calculator](https://depositreturnguide.com/illinois/chicago/) |
+| Illinois (Statewide) | 45 days | yes | 0.01% | 2x | 765 ILCS 710 & 765 ILCS 715 | [Illinois (Statewide) Calculator](https://depositreturnguide.com/illinois/) |
+| Massachusetts | 30 days | yes | bank% | 3x | M.G.L. c. 186, § 15B | [Massachusetts Calculator](https://depositreturnguide.com/massachusetts/) |
+| New Jersey | 30 days | yes | bank% | 2x | N.J.S.A. 46:8-19 to 46:8-21.1 | [New Jersey Calculator](https://depositreturnguide.com/new-jersey/) |
+| Washington, D.C. | 45 days | yes | bank% | 3x | 14 DCMR § 308–311 & D.C. Code § 42-3502.17 | [Washington, D.C. Calculator](https://depositreturnguide.com/washington-dc/) |
+| Minnesota | 21 days | yes | 1.00% | 2x | Minn. Stat. § 504B.178 | [Minnesota Calculator](https://depositreturnguide.com/minnesota/) |
+| Texas | 30 days | no | 0% | 3x | Tex. Prop. Code §§ 92.103–92.109 | [Texas Calculator](https://depositreturnguide.com/texas/) |
+| Florida | 15 days | no | 0% | 1x | Fla. Stat. § 83.49 | [Florida Calculator](https://depositreturnguide.com/florida/) |
+| Washington (incl. Seattle) | 30 days | no | 0% | 2x | RCW 59.18.280 | [Washington (incl. Seattle) Calculator](https://depositreturnguide.com/washington/) |
+| Pennsylvania | 30 days | yes | bank% | 2x | 68 P.S. §§ 250.511a–250.512 | [Pennsylvania Calculator](https://depositreturnguide.com/pennsylvania/) |
+| Ohio | 30 days | yes | 5.00% | 1x | Ohio Rev. Code § 5321.16 | [Ohio Calculator](https://depositreturnguide.com/ohio/) |
+| Georgia | 30 days | no | 0% | 3x | O.C.G.A. §§ 44-7-30 to 44-7-37 | [Georgia Calculator](https://depositreturnguide.com/georgia/) |
+| North Carolina | 30 days | no | 0% | 1x | N.C.G.S. §§ 42-50 to 42-56 | [North Carolina Calculator](https://depositreturnguide.com/north-carolina/) |
+| Virginia | 45 days | no | 0% | 1x | Va. Code § 55.1-1226 | [Virginia Calculator](https://depositreturnguide.com/virginia/) |
+| Michigan | 30 days | no | 0% | 2x | MCL §§ 554.601–554.616 | [Michigan Calculator](https://depositreturnguide.com/michigan/) |
+| Arizona | 14 days | no | 0% | 2x | A.R.S. § 33-1321 | [Arizona Calculator](https://depositreturnguide.com/arizona/) |
+| Colorado | 30 days | no | 0% | 3x | C.R.S. § 38-12-103 | [Colorado Calculator](https://depositreturnguide.com/colorado/) |
+| Oregon | 31 days | no | 0% | 2x | ORS § 90.300 | [Oregon Calculator](https://depositreturnguide.com/oregon/) |
+| Nevada | 30 days | no | 0% | 1x | NRS § 118A.242 | [Nevada Calculator](https://depositreturnguide.com/nevada/) |
+| New York State | 14 days | yes | bank% | 2.0x | N.Y. Gen. Oblig. Law §§ 7-103 & 7-108 | [New York State Calculator](https://depositreturnguide.com/new-york/) |
+| Seattle, WA | 30 days | no | 0% | 2.0x | SMC 7.24.030 & RCW 59.18.280 | [Seattle, WA Calculator](https://depositreturnguide.com/washington/seattle/) |
+| Tennessee | 30 days | no | 0% | 1.0x | Tenn. Code Ann. § 66-28-301 | [Tennessee Calculator](https://depositreturnguide.com/tennessee/) |
+| Indiana | 45 days | no | 0% | 1.0x | Ind. Code § 32-31-3-12 to § 32-31-3-16 | [Indiana Calculator](https://depositreturnguide.com/indiana/) |
+| Wisconsin | 21 days | no | 0% | 2.0x | Wis. Admin. Code § ATCP 134.06 & Wis. Stat. § 704.28 | [Wisconsin Calculator](https://depositreturnguide.com/wisconsin/) |
+| Missouri | 30 days | no | 0% | 2.0x | Mo. Rev. Stat. § 535.300 | [Missouri Calculator](https://depositreturnguide.com/missouri/) |
+| South Carolina | 30 days | no | 0% | 3.0x | S.C. Code Ann. § 27-40-410 | [South Carolina Calculator](https://depositreturnguide.com/south-carolina/) |
+| Utah | 30 days | no | 0% | 1.0x | Utah Code Ann. § 57-17-3 & § 57-17-5 | [Utah Calculator](https://depositreturnguide.com/utah/) |
+| Alabama | 60 days | no | 0% | 2.0x | Ala. Code § 35-9A-201 | [Alabama Calculator](https://depositreturnguide.com/alabama/) |
+| Kentucky | 30 days | no | 0% | 1.0x | Ky. Rev. Stat. § 383.580 | [Kentucky Calculator](https://depositreturnguide.com/kentucky/) |
+| Louisiana | 30 days | no | 0% | 2.0x | La. R.S. 9:3251 – 9:3253 | [Louisiana Calculator](https://depositreturnguide.com/louisiana/) |
+| Oklahoma | 45 days | no | 0% | 1.0x | 41 O.S. § 115 | [Oklahoma Calculator](https://depositreturnguide.com/oklahoma/) |
+| Iowa | 30 days | no | 0% | 1.0x | Iowa Code § 562A.12 | [Iowa Calculator](https://depositreturnguide.com/iowa/) |
+| Arkansas | 60 days | no | 0% | 2.0x | Ark. Code Ann. § 18-16-304 – 306 | [Arkansas Calculator](https://depositreturnguide.com/arkansas/) |
+| Kansas | 30 days | no | 0% | 1.5x | K.S.A. § 58-2550 | [Kansas Calculator](https://depositreturnguide.com/kansas/) |
+| Mississippi | 45 days | no | 0% | 1.0x | Miss. Code Ann. § 89-8-21 | [Mississippi Calculator](https://depositreturnguide.com/mississippi/) |
+| Alaska | 14 days | no | 0% | 2.0x | AS § 34.03.070 | [Alaska Calculator](https://depositreturnguide.com/alaska/) |
+| Delaware | 20 days | no | 0% | 2.0x | 25 Del. C. § 5514 | [Delaware Calculator](https://depositreturnguide.com/delaware/) |
+| Hawaii | 14 days | no | 0% | 3.0x | Haw. Rev. Stat. § 521-44 | [Hawaii Calculator](https://depositreturnguide.com/hawaii/) |
+| Idaho | 21 days | no | 0% | 3.0x | Idaho Code § 6-321 | [Idaho Calculator](https://depositreturnguide.com/idaho/) |
+| Maine | 30 days | no | 0% | 2.0x | 14 M.R.S. § 6031–6038 | [Maine Calculator](https://depositreturnguide.com/maine/) |
+| Montana | 30 days | no | 0% | 1.0x | Mont. Code Ann. § 70-25-201 to 204 | [Montana Calculator](https://depositreturnguide.com/montana/) |
+| Nebraska | 14 days | no | 0% | 1.0x | Neb. Rev. Stat. § 76-1416 | [Nebraska Calculator](https://depositreturnguide.com/nebraska/) |
+| New Hampshire | 30 days | yes | bank% | 2.0x | N.H. RSA § 540-A:6 to 540-A:8 | [New Hampshire Calculator](https://depositreturnguide.com/new-hampshire/) |
+| New Mexico | 30 days | yes | bank% | 1.0x | N.M. Stat. Ann. § 47-8-18 | [New Mexico Calculator](https://depositreturnguide.com/new-mexico/) |
+| North Dakota | 30 days | yes | bank% | 3.0x | N.D.C.C. § 47-16-07.1 | [North Dakota Calculator](https://depositreturnguide.com/north-dakota/) |
+| Rhode Island | 20 days | no | 0% | 2.0x | R.I. Gen. Laws § 34-18-19 | [Rhode Island Calculator](https://depositreturnguide.com/rhode-island/) |
+| South Dakota | 14 days | no | 0% | 1.0x | SDCL § 43-32-6.1 & § 43-32-24 | [South Dakota Calculator](https://depositreturnguide.com/south-dakota/) |
+| Vermont | 14 days | no | 0% | 2.0x | 9 V.S.A. § 4461 | [Vermont Calculator](https://depositreturnguide.com/vermont/) |
+| West Virginia | 60 days | no | 0% | 1.5x | W. Va. Code § 37-6A-2 | [West Virginia Calculator](https://depositreturnguide.com/west-virginia/) |
+| Wyoming | 30 days | no | 0% | 1.0x | Wyo. Stat. § 1-21-1208 | [Wyoming Calculator](https://depositreturnguide.com/wyoming/) |
 
 ## Disclaimer
-Informational legal reference compiled from official state and municipal statutes. Not legal advice.
+Informational statutory reference compiled from public state and municipal codes. Not legal advice.
