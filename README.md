@@ -2,8 +2,10 @@
 
 An open CC BY 4.0 statutory reference index covering **all 56 U.S. jurisdictions** (all 50 states, Washington D.C., and 5 high-interest municipal ordinances) plus **25 state rent late fee cap calculators**, curated by **[DepositReturnGuide.com](https://depositreturnguide.com/)**.
 
-## Free Interactive Tools & Datasets
+## Free Interactive Tools, First-Party Report & Datasets
+- **[2026 U.S. Security Deposit Laws & Rent Late Fee Statistical Report](https://depositreturnguide.com/2026-us-security-deposit-laws-report/)** — First-party statutory benchmark across all 56 jurisdictions (return deadline distribution, mandatory interest states, bad-faith penalty multipliers, and 25-state rent late fee caps).
 - **[All-50-State Security Deposit Return & Interest Calculator](https://depositreturnguide.com/)** — Instant statutory deadline, interest calculation, and printable PDF legal summary card.
+- **[Security Deposit Damage & Depreciation Calculator](https://depositreturnguide.com/damage-deposit-calculator/)** — 10-second prorated deduction & normal wear-and-tear compliance checker (carpet, paint, appliances, and statutory caps).
 - **[56-Jurisdiction Benchmark Table](https://depositreturnguide.com/states/)** — Side-by-side comparison of return deadlines, statutory interest rates, bad-faith penalty multipliers, and small claims limits.
 - **[25-State Rent Late Fee Cap Calculator Hub](https://depositreturnguide.com/rent-late-fee-calculator/)** — Check statutory grace periods, maximum percentage/dollar caps, and overcharge flags.
 - **[Tenant Demand Letter & Small Claims Evidence Packages](https://depositreturnguide.com/pricing/)** — One-time statutory demand letter & court evidence templates.
